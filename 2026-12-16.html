@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puzzle Market Daily · 2026-12-16 · No.144</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--sage:#7a9464;--amber:#c47a30;--lav:#9080a8;--blk:#1e1a14;--bg:#f4f2ee}
+body{background:#e8e6e0;font-family:"Segoe UI","Noto Sans TC",sans-serif;color:var(--blk);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:1rem .5rem}
+.paper{background:#fff;max-width:720px;width:100%;position:relative;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+.page{display:none;padding:1.5rem 1.5rem 5.6rem;animation:fadein .25s ease;min-height:1060px}
+.page.active{display:block}
+@keyframes fadein{from{opacity:.4}to{opacity:1}}
+.mast{text-align:center;padding-bottom:.7rem;border-bottom:1.5px solid var(--blk)}
+.m-eye{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#6a5a40;margin-bottom:5px}
+.m-name{font-family:'Playfair Display',Georgia,serif;font-size:42px;font-weight:900;line-height:.9;letter-spacing:-1px}
+.m-name em{font-style:italic;font-weight:400}
+.m-tag{font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:#8a7a60;margin-top:6px}
+.dateline{display:flex;justify-content:space-between;font-size:12px;color:#6a5a40;padding:5px 0;border-bottom:1.5px solid var(--blk);margin-bottom:.6rem}
+.mast-mini{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px solid var(--blk);padding-bottom:.45rem;margin-bottom:.6rem}
+.mm-name{font-family:'Playfair Display',Georgia,serif;font-size:19px;font-weight:900}
+.mm-name em{font-style:italic;font-weight:400}
+.mm-date{font-size:11px;color:#6a5a40}
+.sec{margin:1rem 0 .5rem;display:flex;align-items:center;gap:8px}
+.sec-l{flex:1;height:1px;background:var(--blk)}
+.sec-t{font-size:8px;letter-spacing:.26em;text-transform:uppercase;white-space:nowrap}
+.story{padding:.7rem 0;border-bottom:.5px solid #e8e0d0}
+.story:last-child{border-bottom:none}
+.s-num{font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#9a8a70;margin-bottom:2px}
+.s-hed{font-size:18px;font-weight:700;line-height:1.32;margin-bottom:5px}
+.s-body{font-size:15px;line-height:1.65;color:#3a3020}
+.s-src{font-size:11px;color:#9a8a70;margin-top:5px}
+.s-src a{color:var(--sage);text-decoration:underline}
+.ok{color:#5a8040}.warn{color:#b07020}
+.viral{color:#b02020;font-weight:700}
+.why{font-size:14px;line-height:1.55;color:#3a3020;margin-top:5px;padding-left:.75rem;border-left:2px solid var(--sage)}
+.why b{color:#5a8040;font-weight:600}
+.ednote{background:var(--bg);padding:.8rem 1rem;margin-top:.75rem}
+.ed-h{font-family:'Playfair Display',Georgia,serif;font-size:15px;font-weight:700;margin-bottom:5px}
+.ed-t{font-size:14px;line-height:1.7;color:#3a3020}
+.wire-cat{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin:.75rem 0 .25rem;color:#6a5a40}
+.wire{padding:.4rem 0;border-bottom:.5px solid #ececec;font-size:15px;line-height:1.6;color:#3a3020}
+.wire:last-child{border-bottom:none}
+.wire b{font-weight:700;color:var(--blk)}
+.wire .geo{font-weight:600;color:#6a5a90;font-size:12px}
+.wire .src{font-size:11px;color:#9a8a70;white-space:nowrap}
+.wire a{color:var(--sage)}
+.newsimg{max-width:100%;max-height:280px;display:block;margin:.4rem 0;border:.5px solid #e8e0d0;object-fit:cover}
+.imgcap{font-size:9px;color:#9a8a70;margin:-.25rem 0 .5rem;font-style:italic}
+.rsum{background:var(--bg);padding:.6rem .85rem;font-size:14px;line-height:1.65;color:#3a3020;margin-bottom:.75rem;font-style:italic}
+.pulse-region{margin-bottom:.5rem}
+.pr-name{font-size:15px;font-weight:700;letter-spacing:.04em;margin-bottom:3px}
+.pr-li{font-size:14px;line-height:1.6;color:#3a3020;padding-left:.85em;text-indent:-.85em}
+.pr-li::before{content:"– "}
+.pr-li a{color:var(--sage)}
+.pr-quiet{font-size:14px;color:#aaa090;font-style:italic}
+.focus{border:1.5px solid var(--blk);padding:1.1rem;margin:.75rem 0}
+.f-tag{font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#b06020;font-weight:600;margin-bottom:5px}
+.f-hed{font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;line-height:1.35;margin-bottom:.6rem}
+.f-lede{font-size:15px;line-height:1.7;color:#3a3020}
+.f-lede a{color:var(--sage)}
+.f-lede p{margin-top:.55rem}
+.wl-item{font-size:15px;line-height:1.95;color:#3a3020;padding-left:1.4em;text-indent:-1.4em}
+.wl-item b{font-weight:600;color:#9a8a70}
+.srcnote{background:var(--bg);padding:.5rem .75rem;font-size:12px;color:#6a5a40;margin-top:.85rem;text-align:center;letter-spacing:.04em}
+.nav{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:.6rem 1.5rem;background:#fff;border-top:.5px solid #e8e0d0}
+.nav button{font-family:inherit;font-size:11px;color:var(--blk);background:none;border:.5px solid var(--blk);padding:5px 14px;cursor:pointer;letter-spacing:.05em}
+.nav button:disabled{opacity:.25;cursor:default}
+.nav button:not(:disabled):hover{background:var(--bg)}
+.pageno{font-size:9px;letter-spacing:.15em;color:#9a8a70}
+.toc{display:flex;gap:4px}
+.toc span{width:6px;height:6px;border-radius:50%;background:#d8d0c0;cursor:pointer}
+.toc span.on{background:var(--blk)}
+.layout{display:flex;gap:1.25rem;align-items:flex-start;justify-content:center;width:100%}
+.aside{width:230px;flex-shrink:0;position:sticky;top:1rem}
+.ap{background:#fffdf9;border:1px solid #e0dcd0;padding:.9rem 1rem;margin-bottom:.75rem}
+.ap-h{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b06020;border-bottom:1px solid #e8e0d0;padding-bottom:6px;margin-bottom:.65rem}
+.ap-t{font-size:13.5px;line-height:1.7;color:#3a3020}
+.ap-link{display:block;font-size:13.5px;color:#7a9464;text-decoration:none;padding:4px 0;border-bottom:.5px solid #f0ece0}
+.ap-link:last-child{border-bottom:none}
+.ap-link:hover{color:#5a7a3a}
+.bwrap{display:flex;flex-wrap:wrap;gap:5px}
+.bchip{font-size:13px;line-height:1.5;color:#3a3020;background:#f4f2ee;border:.5px solid #e8e0d0;padding:3px 8px;white-space:nowrap}
+.toc-link{display:flex;align-items:baseline;gap:8px;font-size:13.5px;color:#3a3020;text-decoration:none;padding:5px 0;border-bottom:.5px solid #f0ece0;cursor:pointer}
+.toc-link:last-child{border-bottom:none}
+.toc-link:hover{color:#7a9464}
+.toc-n{font-size:12px;color:#b06020;font-weight:600;min-width:19px}
+.navwrap{display:flex;flex-direction:column;gap:2px}
+@media(max-width:1240px){.aside{display:none}.layout{display:block}}
+@media(max-width:560px){.m-name{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="aside aside-l">
+  <div class="ap">
+    <p class="ap-h">今日品牌</p>
+    <div class="bwrap"><span class="bchip">Jarir</span><span class="bchip">Educa</span><span class="bchip">Ravensburger</span><span class="bchip">Spielwarenmesse</span><span class="bchip">テンヨー</span><span class="bchip">Guggenheim</span></div>
+  </div>
+</aside>
+<div class="paper" id="paper">
+
+<section class="page active">
+  <div class="mast">
+    <p class="m-eye">International Puzzle Intelligence · Est. 2026</p>
+    <div class="m-name">Puzzle<br><em>Market</em><br>Daily</div>
+    <p class="m-tag">The Global Record of Jigsaw Puzzle Commerce</p>
+  </div>
+  <div class="dateline"><span>Vol. I · No.144 · 2026年12月16日 週三</span><span>Front Page · News Wire</span></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">今日重點</span><div class="sec-l"></div></div>
+
+  <div class="story">
+    <p class="s-num">一</p>
+    <h2 class="s-hed">【中東／通路】沙烏地 Jarir 線上拼圖清單：品名標明 Jigsaw 的 104 件中，Educa 占 82 件</h2>
+    <p class="s-body">本報 12/16 讀取 Jarir Bookstore（沙烏地阿拉伯）線上拼圖分類全部 303 件（含木質幼兒拼圖、立體拼圖、益智遊戲與拼圖膠）。品名含「Jigsaw」者 104 件：Educa 82 件（SAR 39–299）、Ravensburger 11 件（31–127）、無品牌 6 件、Pintoo 3 件、Chico 與 Toy Triangle 各 1 件；其中 93 件有貨、11 件缺貨。此口徑不含品名未寫 Jigsaw 的拼圖（如部分 Nilco 兒童款）。</p>
+    <p class="s-src"><span class="warn">&#9888; 單一來源（零售商網頁，12/16 讀取）</span> · Jarir · <a href="https://www.jarir.com/sa-en/toys-games/puzzles.html" target="_blank">分類頁 →</a> · <a href="https://www.jarir.com/sa-en/educa-puzzles-680934.html" target="_blank">Educa 商品例 →</a></p>
+    <p class="s-body"><b>Why it matters｜</b>先前各期只取分類首頁 12 件，今天是第一份全量基準，之後可逐週比對品牌增減。這是線上清單，不代表實體門市陳列，也不代表銷量。</p>
+  </div>
+
+  <div class="story">
+    <p class="s-num">二</p>
+    <h2 class="s-hed">【歐洲／展會】紐倫堡玩具展 Spielwarenmesse 自 2028 年起由五天縮為四天</h2>
+    <p class="s-body">主辦方公布，2028 年起國際玩具展在紐倫堡的展期改為四天。理由是依參展商與專業觀眾回饋集中商務活動，少一天也可降低人事與住宿成本，並讓行程限於工作日內。紐倫堡在地媒體 NN.de 的同題報導標題則直指飯店價格過高。</p>
+    <p class="s-src"><span class="ok">&#10003; 雙來源確認（Toy World、NN.de（僅標題））</span> · Toy World Magazine · <a href="https://toyworldmag.co.uk/spielwarenmesse-reveals-show-changes-from-2028/" target="_blank">原文 →</a></p>
+  </div>
+
+  <div class="story">
+    <p class="s-num">三</p>
+    <h2 class="s-hed">【日本／新品】テンヨー 12/18 推出兩款新幹線兒童拼圖：40 片與 80 片，各 858 日圓</h2>
+    <p class="s-body">「はしる！しんかんせん！」（40 片，3–6 歲）收錄 E8 系、N700S、E5 系、Doctor Yellow 等 10 種現役車輛；「はやいな！しんかんせん！」（80 片，5 歲起）收錄 0 系到 E8 系共 21 種並標示最高速度。拼圖本體 26×37.5 公分、附專用蓋，使用實車照片；廠商稿主打年末返鄉送禮。</p>
+    <img class="wire-img" src="https://prcdn.freetls.fastly.net/release_image/182787/12/182787-12-37fcafc0a0f166213eae388b6139cf5e-1200x630.jpg" alt="テンヨー 新幹線チャイルドパズル" style="max-width:100%;max-height:280px;object-fit:cover" onerror="this.style.display='none'">
+    <p class="imgcap">圖／テンヨー新聞稿（PR TIMES）</p>
+    <p class="s-src"><span class="warn">&#9888; 單一來源（テンヨー新聞稿）</span> · PR TIMES · <a href="https://prtimes.jp/main/html/rd/p/000000012.000182787.html" target="_blank">原文 →</a></p>
+  </div>
+
+  <div class="ednote">
+    <p class="ed-h">Editor's Note · 今日判斷</p>
+    <p class="ed-t">本報首次讀完 Jarir 拼圖分類全部 303 件：標明 Jigsaw 的商品近八成是 Educa。本報判斷，其他品牌要進這個通路，面對的是已高度集中的選品，應先查代理關係。</p>
+  </div>
+</section>
+
+<section class="page">
+  <div class="mast-mini"><span class="mm-name">Puzzle <em>Market</em> Daily</span><span class="mm-date">News Wire · No.144 · 2026-12-16</span></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">News Wire</span><div class="sec-l"></div></div>
+  <div class="wire">
+    <p class="w-item">[北美] <strong>Karen Puzzles 的發光聖誕拼圖連三支短片</strong> — 12/14 開箱後，12/15 起拼（美東時間），最新一支片名稱這款拼圖只有一個部分是簡單的；說明欄未列品牌與型號。YouTube · <span class="warn">&#9888; 單一來源（創作者本人）</span> · <a href="https://www.youtube.com/shorts/aWnnOwo9fPY" target="_blank">原文 →</a></p>
+  </div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">藝術策展風向球</span><div class="sec-l"></div></div>
+  <div class="wire">
+    <p class="w-item">[北美] <strong>紐約 Guggenheim 2027 年 2 月起推出徐道獲（Do Ho Suh）紐約首次大型美術館個展</strong><br><b>展覽摘要：</b>展名《I Dream in Another Language》，橫跨 30 多年創作，以素描、雕塑與大型裝置探討人在不同地點之間的移動、記憶與社群。重點是首度發表《Rubbing/Loving》：以拓印重現他在紐約 Chelsea 住了近 20 年的住所，觀眾可走入其中。另有以水溶性布料車縫線轉印到紙漿上的作品。<br><b>藝術家：</b>Do Ho Suh（徐道獲）。<br><b>作品：</b>《Rubbing/Loving: Apartment A and B, 348 West 22nd Street》（2014–26），全展逾 50 件，完整清單未公布。<br><b>展期與地點：</b>Solomon R. Guggenheim Museum（紐約），2027 年 2 月開展；網路展覽列表摘要載 2/19–8/1（本報未開頁核實）。<br><b>拼圖轉化參考（本報判斷）：</b>半透明建築結構與縫線紙本具辨識度，但立體裝置轉為平面拼圖需重新構圖，紙本線條作品較適合。<br><span class="ok">&#10003; 雙來源確認（Galerie、Hypebeast）</span> · <a href="https://galeriemagazine.com/korean-artist-do-ho-suh-to-take-over-the-guggenheim-in-first-major-new-york-solo-show/" target="_blank">Galerie →</a> · <a href="https://hypebeast.com/2026/11/do-ho-suh-guggenheim-exhibition-nyc-2027-announcement" target="_blank">Hypebeast →</a></p>
+    <img class="wire-img" src="https://galeriemagazine.com/wp-content/uploads/2026/11/Rubbing_Loving_Photo-Christopher-Payne_6-2048x1536-1.jpg" alt="Do Ho Suh Rubbing/Loving 裝置" style="max-width:100%;max-height:280px;object-fit:cover" onerror="this.style.display='none'">
+    <p class="imgcap">圖／Galerie 引 Guggenheim 提供照片（攝影 Christopher Payne）</p>
+  </div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">本週值得追蹤</span><div class="sec-l"></div></div>
+  <p class="wl-item"><b>1</b>　12/17 AEPUZZ「Sumando Piezas」開跑，比賽期至 2027/1/17</p>
+  <p class="wl-item"><b>2</b>　12/18 テンヨー多款新品發售；價格定錨追蹤</p>
+  <p class="wl-item"><b>3</b>　12/23 Jarir 清單首次週比對</p>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">Regional Pulse 摘要</span><div class="sec-l"></div></div>
+  <div class="rsum">週三：中東通路首份全量清單，歐洲大展改制，日本兒童拼圖趕年末返鄉檔。</div>
+  <div class="pulse-region"><p class="pr-name">中東</p><p class="pr-li">Jarir 清單（頭條）；Amazon.ae 回 503；阿拉伯文查詢無結果。</p></div>
+  <div class="pulse-region"><p class="pr-name">歐洲</p><p class="pr-li">Spielwarenmesse 改四天（頭條）；AEPUZZ 明天開賽。</p></div>
+  <div class="pulse-region"><p class="pr-name">日本</p><p class="pr-li">テンヨー兒童款（頭條）；早組大賽消息獲多家地方媒體轉載同一新聞稿。</p></div>
+  <div class="pulse-region"><p class="pr-name">北美</p><p class="pr-li">Karen Puzzles 短片、Guggenheim 展訊；Reddit 與 The Toy Book 仍受阻。</p></div>
+  <div class="pulse-region"><p class="pr-name">澳洲／大中華</p><p class="pr-li">無可採用的新訊息。昨日的 ACCA Kent Monkman 個展另獲 SMH、National Indigenous Times 報導。</p></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">Source Desk</span><div class="sec-l"></div></div>
+  <div class="srcnote">本期可用：Jarir、Toy World、PR TIMES、YouTube 三頻道、Galerie、Hypebeast、BEVERLY Atom、AJPA、AEPUZZ、WJPF、Google News 多組查詢。受阻：Reddit（HTTP 404／429）、The Toy Book（HTTP 403）、Amazon.ae（HTTP 503）；日本協會網站連線失敗。</div>
+</section>
+
+<div class="nav">
+  <button id="prev">← 上一頁</button>
+  <div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+    <a href="https://admeliora-tw.github.io/puzzle-daily/" style="font-size:9px;letter-spacing:.12em;color:#6a5a40;text-decoration:none;border-bottom:.5px solid #d8d0c0;padding-bottom:2px;" title="回到歷期索引">&#8592; 全部期數</a><span class="pageno" id="pgno">PAGE 1 / 2</span>
+    <div class="toc" id="toc"></div>
+  </div>
+  <button id="next">下一頁 →</button>
+</div>
+</div>
+
+<script>
+(function(){
+  var pages=document.querySelectorAll('.page'),cur=0,n=pages.length;
+  var prev=document.getElementById('prev'),next=document.getElementById('next'),pgno=document.getElementById('pgno'),toc=document.getElementById('toc');
+  for(var i=0;i<n;i++){var d=document.createElement('span');d.dataset.i=i;d.onclick=function(){go(+this.dataset.i)};toc.appendChild(d)}
+  function go(i){if(i<0||i>=n)return;pages[cur].classList.remove('active');cur=i;pages[cur].classList.add('active');
+    pgno.textContent='PAGE '+(cur+1)+' / '+n;prev.disabled=(cur===0);next.disabled=(cur===n-1);
+    var dots=toc.children;for(var j=0;j<n;j++)dots[j].className=(j===cur)?'on':'';
+    window.scrollTo(0,0)}
+  prev.onclick=function(){go(cur-1)};next.onclick=function(){go(cur+1)};
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
+  var x0=null;
+  document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  document.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;
+    if(Math.abs(dx)>60){dx<0?go(cur+1):go(cur-1)}x0=null},{passive:true});
+  window.goPage=go;
+  var h=parseInt((location.hash||'').replace('#p',''),10);
+  go(isNaN(h)?0:h-1);
+})();
+</script>
+<aside class="aside aside-r">
+  <div class="ap">
+    <p class="ap-h">本期目錄</p>
+    <a class="toc-link" onclick="goPage(0);return false;"><span class="toc-n">P1</span>今日三大重點</a><a class="toc-link" onclick="goPage(1);return false;"><span class="toc-n">P2</span>News Wire 五維度</a>
+  </div>
+  <div class="ap">
+    <p class="ap-h">前後期</p>
+    <div class="navwrap"><a class="ap-link" href="2026-12-15.html">&larr; 2026-12-15</a></div>
+  </div>
+  <div class="ap">
+    <p class="ap-h">歷期</p>
+    <a class="ap-link" href="https://admeliora-tw.github.io/puzzle-daily/">全部期數索引 &rarr;</a>
+    <p class="ap-t" style="margin-top:.5rem;color:#9a8a70">鍵盤 &larr; &rarr; 或滑動可翻頁</p>
+  </div>
+</aside>
+</div>
+</body>
+</html>
