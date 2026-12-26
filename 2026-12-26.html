@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puzzle Market Daily · 2026-12-26 · No.154</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--sage:#7a9464;--amber:#c47a30;--lav:#9080a8;--blk:#1e1a14;--bg:#f4f2ee}
+body{background:#e8e6e0;font-family:"Segoe UI","Noto Sans TC",sans-serif;color:var(--blk);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:1rem .5rem}
+.paper{background:#fff;max-width:720px;width:100%;position:relative;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+.page{display:none;padding:1.5rem 1.5rem 5.6rem;animation:fadein .25s ease;min-height:1060px}
+.page.active{display:block}
+@keyframes fadein{from{opacity:.4}to{opacity:1}}
+.mast{text-align:center;padding-bottom:.7rem;border-bottom:1.5px solid var(--blk)}
+.m-eye{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#6a5a40;margin-bottom:5px}
+.m-name{font-family:'Playfair Display',Georgia,serif;font-size:42px;font-weight:900;line-height:.9;letter-spacing:-1px}
+.m-name em{font-style:italic;font-weight:400}
+.m-tag{font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:#8a7a60;margin-top:6px}
+.dateline{display:flex;justify-content:space-between;font-size:12px;color:#6a5a40;padding:5px 0;border-bottom:1.5px solid var(--blk);margin-bottom:.6rem}
+.mast-mini{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px solid var(--blk);padding-bottom:.45rem;margin-bottom:.6rem}
+.mm-name{font-family:'Playfair Display',Georgia,serif;font-size:19px;font-weight:900}
+.mm-name em{font-style:italic;font-weight:400}
+.mm-date{font-size:11px;color:#6a5a40}
+.sec{margin:1rem 0 .5rem;display:flex;align-items:center;gap:8px}
+.sec-l{flex:1;height:1px;background:var(--blk)}
+.sec-t{font-size:8px;letter-spacing:.26em;text-transform:uppercase;white-space:nowrap}
+.story{padding:.7rem 0;border-bottom:.5px solid #e8e0d0}
+.story:last-child{border-bottom:none}
+.s-num{font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#9a8a70;margin-bottom:2px}
+.s-hed{font-size:18px;font-weight:700;line-height:1.32;margin-bottom:5px}
+.s-body{font-size:15px;line-height:1.65;color:#3a3020}
+.s-src{font-size:11px;color:#9a8a70;margin-top:5px}
+.s-src a{color:var(--sage);text-decoration:underline}
+.ok{color:#5a8040}.warn{color:#b07020}
+.viral{color:#b02020;font-weight:700}
+.why{font-size:14px;line-height:1.55;color:#3a3020;margin-top:5px;padding-left:.75rem;border-left:2px solid var(--sage)}
+.why b{color:#5a8040;font-weight:600}
+.ednote{background:var(--bg);padding:.8rem 1rem;margin-top:.75rem}
+.ed-h{font-family:'Playfair Display',Georgia,serif;font-size:15px;font-weight:700;margin-bottom:5px}
+.ed-t{font-size:14px;line-height:1.7;color:#3a3020}
+.wire-cat{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin:.75rem 0 .25rem;color:#6a5a40}
+.wire{padding:.4rem 0;border-bottom:.5px solid #ececec;font-size:15px;line-height:1.6;color:#3a3020}
+.wire:last-child{border-bottom:none}
+.wire b{font-weight:700;color:var(--blk)}
+.wire .geo{font-weight:600;color:#6a5a90;font-size:12px}
+.wire .src{font-size:11px;color:#9a8a70;white-space:nowrap}
+.wire a{color:var(--sage)}
+.newsimg{max-width:100%;max-height:280px;display:block;margin:.4rem 0;border:.5px solid #e8e0d0;object-fit:cover}
+.imgcap{font-size:9px;color:#9a8a70;margin:-.25rem 0 .5rem;font-style:italic}
+.rsum{background:var(--bg);padding:.6rem .85rem;font-size:14px;line-height:1.65;color:#3a3020;margin-bottom:.75rem;font-style:italic}
+.pulse-region{margin-bottom:.5rem}
+.pr-name{font-size:15px;font-weight:700;letter-spacing:.04em;margin-bottom:3px}
+.pr-li{font-size:14px;line-height:1.6;color:#3a3020;padding-left:.85em;text-indent:-.85em}
+.pr-li::before{content:"– "}
+.pr-li a{color:var(--sage)}
+.pr-quiet{font-size:14px;color:#aaa090;font-style:italic}
+.focus{border:1.5px solid var(--blk);padding:1.1rem;margin:.75rem 0}
+.f-tag{font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#b06020;font-weight:600;margin-bottom:5px}
+.f-hed{font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;line-height:1.35;margin-bottom:.6rem}
+.f-lede{font-size:15px;line-height:1.7;color:#3a3020}
+.f-lede a{color:var(--sage)}
+.f-lede p{margin-top:.55rem}
+.wl-item{font-size:15px;line-height:1.95;color:#3a3020;padding-left:1.4em;text-indent:-1.4em}
+.wl-item b{font-weight:600;color:#9a8a70}
+.srcnote{background:var(--bg);padding:.5rem .75rem;font-size:12px;color:#6a5a40;margin-top:.85rem;text-align:center;letter-spacing:.04em}
+.nav{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:.6rem 1.5rem;background:#fff;border-top:.5px solid #e8e0d0}
+.nav button{font-family:inherit;font-size:11px;color:var(--blk);background:none;border:.5px solid var(--blk);padding:5px 14px;cursor:pointer;letter-spacing:.05em}
+.nav button:disabled{opacity:.25;cursor:default}
+.nav button:not(:disabled):hover{background:var(--bg)}
+.pageno{font-size:9px;letter-spacing:.15em;color:#9a8a70}
+.toc{display:flex;gap:4px}
+.toc span{width:6px;height:6px;border-radius:50%;background:#d8d0c0;cursor:pointer}
+.toc span.on{background:var(--blk)}
+.layout{display:flex;gap:1.25rem;align-items:flex-start;justify-content:center;width:100%}
+.aside{width:230px;flex-shrink:0;position:sticky;top:1rem}
+.ap{background:#fffdf9;border:1px solid #e0dcd0;padding:.9rem 1rem;margin-bottom:.75rem}
+.ap-h{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b06020;border-bottom:1px solid #e8e0d0;padding-bottom:6px;margin-bottom:.65rem}
+.ap-t{font-size:13.5px;line-height:1.7;color:#3a3020}
+.ap-link{display:block;font-size:13.5px;color:#7a9464;text-decoration:none;padding:4px 0;border-bottom:.5px solid #f0ece0}
+.ap-link:last-child{border-bottom:none}
+.ap-link:hover{color:#5a7a3a}
+.bwrap{display:flex;flex-wrap:wrap;gap:5px}
+.bchip{font-size:13px;line-height:1.5;color:#3a3020;background:#f4f2ee;border:.5px solid #e8e0d0;padding:3px 8px;white-space:nowrap}
+.toc-link{display:flex;align-items:baseline;gap:8px;font-size:13.5px;color:#3a3020;text-decoration:none;padding:5px 0;border-bottom:.5px solid #f0ece0;cursor:pointer}
+.toc-link:last-child{border-bottom:none}
+.toc-link:hover{color:#7a9464}
+.toc-n{font-size:12px;color:#b06020;font-weight:600;min-width:19px}
+.navwrap{display:flex;flex-direction:column;gap:2px}
+@media(max-width:1240px){.aside{display:none}.layout{display:block}}
+@media(max-width:560px){.m-name{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="aside aside-l">
+  <div class="ap">
+    <p class="ap-h">今日品牌</p>
+    <div class="bwrap"><span class="bchip">BEVERLY</span><span class="bchip">Just Jigsaws</span><span class="bchip">Ravensburger</span><span class="bchip">プレックス</span><span class="bchip">GUNDAM</span><span class="bchip">William Kentridge</span></div>
+  </div>
+</aside>
+<div class="paper" id="paper">
+
+<section class="page active">
+  <div class="mast">
+    <p class="m-eye">International Puzzle Intelligence · Est. 2026</p>
+    <div class="m-name">Puzzle<br><em>Market</em><br>Daily</div>
+    <p class="m-tag">The Global Record of Jigsaw Puzzle Commerce</p>
+  </div>
+  <div class="dateline"><span>Vol. I · No.154 · 2026年12月26日 週六</span><span>Front Page · News Wire</span></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">今日重點</span><div class="sec-l"></div></div>
+
+  <div class="story">
+    <p class="s-num">一</p>
+    <h2 class="s-hed">【日本新品】BEVERLY 公布 3/12 發售 12 款：「地獄拼圖」系列 15 周年，純白、漆黑推出 300 片版</h2>
+    <p class="s-body">12 款中 300 片占 7 款，另有 600 片 1 款、1000 微片 2 款、1000 片 2 款。單色高難度系列「地獄パズル」新增 300 片《純白地獄》《漆黑地獄》，各 ¥1,980，附完成證明貼紙。兩款鋼彈 1000 片各 ¥4,400：2025 全世界鋼彈總選舉第 1 名 ν 鋼彈紀念插畫，以及 2027 年 4 月開播的《機動戦士ガンダムRG XARX-ZERO》，由プレックス發行、BEVERLY 經銷。其餘為 111 犬種圖鑑、原井加代美兩款與日本風景五款，¥1,980–2,640。以上為含稅的廠商建議售價。</p>
+    <img class="wire-img" src="https://cdn.shopify.com/s/files/1/0820/9504/6942/files/27JF3jigoku_omote.jpg?v=1798175838" alt="BEVERLY 地獄拼圖 300 片新品傳單" style="max-width:100%;max-height:280px;object-fit:cover" onerror="this.style.display='none'">
+    <p class="imgcap">圖／BEVERLY 官網新品傳單</p>
+    <p class="s-src"><span class="warn">&#9888; 單一來源（BEVERLY 官方公告）</span> · <a href="https://be-en.co.jp/blogs/news/new2027_03_12" target="_blank">BEVERLY 公告 →</a> · <a href="https://be-en.co.jp/products/300-242" target="_blank">《純白地獄》商品頁 →</a></p>
+  </div>
+
+  <div class="story">
+    <p class="s-num">二</p>
+    <h2 class="s-hed">【英國製造】BBC 專訪 Just Jigsaws：德比郡家族工廠自 1973 年起手工切割木拼圖，目錄已逾 280 款</h2>
+    <p class="s-body">BBC 12/25 報導，Just Jigsaws 位於德比郡 Alfreton，由第三代 John Trowsdale 經營，是英格蘭少數仍從頭製作拼圖的公司；公司表示產品都不使用雷射切割。首本目錄只有 4 款，現在超過 280 款，印刷、盒子與膠水多來自英格蘭中部供應商。71 歲的切割師傅 Gary Szillat 從業逾 50 年，John 擔心技術一旦失傳就無法恢復。該公司以兒童木質拼圖為主。</p>
+    <img class="wire-img" src="https://ichef.bbci.co.uk/news/1024/branded_news/0384/live/98b40520-fe41-11f1-8688-0350b5f56099.png" alt="Just Jigsaws 手工木拼圖" style="max-width:100%;max-height:280px;object-fit:cover" onerror="this.style.display='none'">
+    <p class="imgcap">圖／BBC 報導配圖</p>
+    <p class="s-src"><span class="warn">&#9888; 單一來源（BBC）</span> · <a href="https://www.bbc.com/news/articles/cwx22y68z0vjo" target="_blank">BBC →</a></p>
+  </div>
+
+  <div class="story">
+    <p class="s-num">三</p>
+    <h2 class="s-hed">【北美賽事】科羅拉多拼圖店 Mind Quest 近一周年：約三分之一玩家將參加州賽，部分已報名 3 月全國賽</h2>
+    <p class="s-body">KOAA 報導，Palmer Lake 的 Mind Quest Puzzles and Games 每週舉辦速拼活動，有常客一個月參加三、四次。共同經營者 Karen Wells 說，不少今年才接觸速拼的人已報名全國賽。全國賽訂於 2027/3/19–21 在亞特蘭大舉行（日期依主辦單位 USA Jigsaw Puzzle Association 官網）。</p>
+    <p class="s-src"><span class="warn">&#9888; 單一來源（KOAA News5）</span> · <a href="https://www.koaa.com/news/local-news/palmer-lake-puzzle-shop-builds-community-one-piece-at-a-time-as-competitors-eye-nationals" target="_blank">KOAA News5 →</a></p>
+  </div>
+
+  <div class="why"><p class="s-body"><b>Why it matters｜</b>純白、漆黑兩款 300 片定價 ¥1,980，與同批風景 300 片相同，低於犬種圖鑑與原井加代美的 ¥2,420。單色款不需要圖像也能維持同一價位，並以「完成證明」貼紙和 SNS 標籤帶動曬圖（本報推論；銷售表現未查）。</p></div>
+  <div class="why"><p class="s-body"><b>Why it matters｜</b>Mind Quest 每週辦速拼活動，把新手帶進州賽與全國賽。對實體通路而言，固定賽事提供了回訪理由（本報推論；報導未提供營收或來客數）。</p></div>
+
+  <div class="ednote">
+    <p class="ed-h">Editor's Note · 今日判斷</p>
+    <p class="ed-t">今日新品訊號集中在日本：BEVERLY 一次公布 12 款，其中 7 款是 300 片。英國與北美的報導則落在手工製造與在地賽事社群。</p>
+    <p class="ed-t" style="margin-top:.6rem"><b>更正｜</b>本報此前引用的 BEVERLY 官方商店價格（例如 10/9 的 12/11 新品清單、價格定錨的 ¥2,805）實為會員價（定價 85 折），並非一般售價。以《富士を望む花色絨毯》為例，一般售價為 ¥3,300、會員價 ¥2,805；《マナローラ〜彩りの海辺〜》一般售價 ¥4,070、會員價 ¥3,459。更正紀錄見修正台帳 COR-010。</p>
+  </div>
+</section>
+
+<section class="page">
+  <div class="mast-mini"><span class="mm-name">Puzzle <em>Market</em> Daily</span><span class="mm-date">News Wire · No.154 · 2026-12-26</span></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">News Wire</span><div class="sec-l"></div></div>
+  <p class="wire-cat">全球定價與通路風向</p>
+  <div class="wire"><span class="geo">[澳洲]</span> <b>Metro Hobbies 的 Ravensburger《Rainbow of Birds》1000 片由 A$31.99 升至 A$39.99</b> — 比 11/10 高 25%。其間多次未能取價，無法判定調價日期與原因；商品頁目前顯示到貨通知。<span class="src">&#9888; 單一來源 · <a href="https://www.metrohobbies.com.au/products/ravensburger-00281-9-rainbow-of-birds-1000pc-jigsaw-puzzle" target="_blank">Metro Hobbies →</a></span></div>
+
+  <p class="wire-cat">國際賽事與選手動態</p>
+  <div class="wire"><span class="geo">[北美]</span> <b>加拿大里賈納公共圖書館首辦拼圖賽，三隊雙人組參加</b> — 12/23 於 Prince of Wales 分館舉行，比拼 500 片；該館過去辦過拼圖交換。<span class="src">&#9888; 單一來源 · <a href="https://www.620ckrm.com/2026/12/25/regina-public-library-offers-holiday-activities-for-families-and-puzzle-enthusiasts/" target="_blank">620 CKRM →</a></span></div>
+
+  <p class="wire-cat">全球藝術策展與藝術 IP 風向球</p>
+  <div class="wire"><span class="geo">[法國]</span> <b>凡爾賽宮 2027 年秋季推出威廉・肯特里奇（William Kentridge）大型個展</b>
+    <p style="margin-top:.35rem"><b>展覽摘要｜</b>展覽匯集雕塑、裝置與錄像，包含專為凡爾賽創作的新作。藝術家將在南翼的帝國廳做現地創作，回應這組紀念拿破崙戰功的空間；第二部分轉向 1968 年巴黎五月風暴，展名即取自當年口號「Soyez réalistes, demandez l'impossible」（務實一點，要求不可能的事）。皇家庭院另設一件大型雕塑迎接觀眾。</p>
+    <p><b>藝術家｜</b>William Kentridge（南非）。<b>作品｜</b>作品清單未公布。<br><b>展期與地點｜</b>2027/9/28–2028/2/27，法國凡爾賽宮南翼帝國廳。策展人 Laurent Salomé。</p>
+    <p><b>商業轉化觀察｜</b>官方頁未提及周邊商品；歷史空間與當代創作並置的畫面，可列為圖像選題參考（本報推論）。</p>
+    <img class="wire-img" src="https://en.chateauversailles.fr/sites/default/files/styles/reseaux_sociaux/public/visuels_principaux/evenements/-c-toumi_medhi-dsc3390.jpg.webp?h=0826c5a3&amp;itok=_SOcTjSS" alt="William Kentridge 於凡爾賽宮帝國廳" style="max-width:100%;max-height:280px;object-fit:cover" onerror="this.style.display='none'">
+    <p class="imgcap">圖／凡爾賽宮官網，© EPV / Medhi Toumi</p>
+    <span class="src">&#9888; 單一來源（館方） · <a href="https://en.chateauversailles.fr/news/exhibitions/exhibition-william-kentridge" target="_blank">凡爾賽宮 →</a></span></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">本週值得追蹤</span><div class="sec-l"></div></div>
+  <p class="wl-item"><b>1</b>　12/29（週二）價格定錨：Metro Hobbies A$39.99 是否維持、是否補貨</p>
+  <p class="wl-item"><b>2</b>　12/30（週三）中東貨架快照：阿聯地標題材拼圖是否仍在</p>
+  <p class="wl-item"><b>3</b>　橫濱艾瑞・卡爾展與 AMUSÉUM 博多是否販售拼圖</p>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">Regional Pulse</span><div class="sec-l"></div></div>
+  <div class="rsum">日本有整批新品，英國與北美以製造和社群報導為主；中東與大中華未見可收的新內容。</div>
+  <div class="pulse-region"><p class="pr-name">日本</p><p class="pr-li">BEVERLY 3/12 新品見頭版；其他廠商在 48 小時內未見新公告。</p></div>
+  <div class="pulse-region"><p class="pr-name">北美</p><p class="pr-li">科羅拉多與里賈納兩則賽事社群消息；Reddit 受阻，三個 YouTube 頻道 48 小時內無新片。</p></div>
+  <div class="pulse-region"><p class="pr-name">歐洲</p><p class="pr-li">BBC 專訪與凡爾賽展覽；AEPUZZ 最新仍為 12/8。</p></div>
+  <div class="pulse-region"><p class="pr-name">澳洲</p><p class="pr-li">Metro Hobbies 價格變動；AJPA 最新仍為 12/22。</p></div>
+  <div class="pulse-region"><p class="pr-name">中東／大中華</p><p class="pr-li">查詢結果中無拼圖產業訊號。</p></div>
+  <div class="pulse-region"><p class="pr-name">追蹤更新</p><p class="pr-li">12/24 報導的 CBC、Bluffton、Pittsfield 三則，連續三日未見第二來源，標記為僅單一來源、暫無佐證。</p></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">Source Desk</span><div class="sec-l"></div></div>
+  <div class="srcnote">本期可用：BEVERLY、BBC、KOAA News5、USA Jigsaw Puzzle Association、620 CKRM、凡爾賽宮、Metro Hobbies、AJPA、AEPUZZ、WJPF、YouTube、Google News。受阻：Reddit（HTTP 404／429）、The Toy Book 與 Toy World（HTTP 403）。</div>
+</section>
+
+<div class="nav">
+  <button id="prev">← 上一頁</button>
+  <div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+    <a href="https://admeliora-tw.github.io/puzzle-daily/" style="font-size:9px;letter-spacing:.12em;color:#6a5a40;text-decoration:none;border-bottom:.5px solid #d8d0c0;padding-bottom:2px;" title="回到歷期索引">&#8592; 全部期數</a><span class="pageno" id="pgno">PAGE 1 / 2</span>
+    <div class="toc" id="toc"></div>
+  </div>
+  <button id="next">下一頁 →</button>
+</div>
+</div>
+
+<script>
+(function(){
+  var pages=document.querySelectorAll('.page'),cur=0,n=pages.length;
+  var prev=document.getElementById('prev'),next=document.getElementById('next'),pgno=document.getElementById('pgno'),toc=document.getElementById('toc');
+  for(var i=0;i<n;i++){var d=document.createElement('span');d.dataset.i=i;d.onclick=function(){go(+this.dataset.i)};toc.appendChild(d)}
+  function go(i){if(i<0||i>=n)return;pages[cur].classList.remove('active');cur=i;pages[cur].classList.add('active');
+    pgno.textContent='PAGE '+(cur+1)+' / '+n;prev.disabled=(cur===0);next.disabled=(cur===n-1);
+    var dots=toc.children;for(var j=0;j<n;j++)dots[j].className=(j===cur)?'on':'';
+    window.scrollTo(0,0)}
+  prev.onclick=function(){go(cur-1)};next.onclick=function(){go(cur+1)};
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
+  var x0=null;
+  document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  document.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;
+    if(Math.abs(dx)>60){dx<0?go(cur+1):go(cur-1)}x0=null},{passive:true});
+  window.goPage=go;
+  var h=parseInt((location.hash||'').replace('#p',''),10);
+  go(isNaN(h)?0:h-1);
+})();
+</script>
+<aside class="aside aside-r">
+  <div class="ap">
+    <p class="ap-h">本期目錄</p>
+    <a class="toc-link" onclick="goPage(0);return false;"><span class="toc-n">P1</span>今日三大重點</a><a class="toc-link" onclick="goPage(1);return false;"><span class="toc-n">P2</span>News Wire 五維度</a>
+  </div>
+  <div class="ap">
+    <p class="ap-h">前後期</p>
+    <div class="navwrap"><a class="ap-link" href="2026-12-25.html">&larr; 2026-12-25</a></div>
+  </div>
+  <div class="ap">
+    <p class="ap-h">歷期</p>
+    <a class="ap-link" href="https://admeliora-tw.github.io/puzzle-daily/">全部期數索引 &rarr;</a>
+    <p class="ap-t" style="margin-top:.5rem;color:#9a8a70">鍵盤 &larr; &rarr; 或滑動可翻頁</p>
+  </div>
+</aside>
+</div>
+</body>
+</html>
