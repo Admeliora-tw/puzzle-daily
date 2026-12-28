@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puzzle Market Daily · 2026-12-28 · No.156</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--sage:#7a9464;--amber:#c47a30;--lav:#9080a8;--blk:#1e1a14;--bg:#f4f2ee}
+body{background:#e8e6e0;font-family:"Segoe UI","Noto Sans TC",sans-serif;color:var(--blk);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:1rem .5rem}
+.paper{background:#fff;max-width:720px;width:100%;position:relative;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+.page{display:none;padding:1.5rem 1.5rem 5.6rem;animation:fadein .25s ease;min-height:1060px}
+.page.active{display:block}
+@keyframes fadein{from{opacity:.4}to{opacity:1}}
+.mast{text-align:center;padding-bottom:.7rem;border-bottom:1.5px solid var(--blk)}
+.m-eye{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#6a5a40;margin-bottom:5px}
+.m-name{font-family:'Playfair Display',Georgia,serif;font-size:42px;font-weight:900;line-height:.9;letter-spacing:-1px}
+.m-name em{font-style:italic;font-weight:400}
+.m-tag{font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:#8a7a60;margin-top:6px}
+.dateline{display:flex;justify-content:space-between;font-size:12px;color:#6a5a40;padding:5px 0;border-bottom:1.5px solid var(--blk);margin-bottom:.6rem}
+.mast-mini{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px solid var(--blk);padding-bottom:.45rem;margin-bottom:.6rem}
+.mm-name{font-family:'Playfair Display',Georgia,serif;font-size:19px;font-weight:900}
+.mm-name em{font-style:italic;font-weight:400}
+.mm-date{font-size:11px;color:#6a5a40}
+.sec{margin:1rem 0 .5rem;display:flex;align-items:center;gap:8px}
+.sec-l{flex:1;height:1px;background:var(--blk)}
+.sec-t{font-size:8px;letter-spacing:.26em;text-transform:uppercase;white-space:nowrap}
+.story{padding:.7rem 0;border-bottom:.5px solid #e8e0d0}
+.story:last-child{border-bottom:none}
+.s-num{font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#9a8a70;margin-bottom:2px}
+.s-hed{font-size:18px;font-weight:700;line-height:1.32;margin-bottom:5px}
+.s-body{font-size:15px;line-height:1.65;color:#3a3020}
+.s-src{font-size:11px;color:#9a8a70;margin-top:5px}
+.s-src a{color:var(--sage);text-decoration:underline}
+.ok{color:#5a8040}.warn{color:#b07020}
+.viral{color:#b02020;font-weight:700}
+.why{font-size:14px;line-height:1.55;color:#3a3020;margin-top:5px;padding-left:.75rem;border-left:2px solid var(--sage)}
+.why b{color:#5a8040;font-weight:600}
+.ednote{background:var(--bg);padding:.8rem 1rem;margin-top:.75rem}
+.ed-h{font-family:'Playfair Display',Georgia,serif;font-size:15px;font-weight:700;margin-bottom:5px}
+.ed-t{font-size:14px;line-height:1.7;color:#3a3020}
+.wire-cat{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin:.75rem 0 .25rem;color:#6a5a40}
+.wire{padding:.4rem 0;border-bottom:.5px solid #ececec;font-size:15px;line-height:1.6;color:#3a3020}
+.wire:last-child{border-bottom:none}
+.wire b{font-weight:700;color:var(--blk)}
+.wire .geo{font-weight:600;color:#6a5a90;font-size:12px}
+.wire .src{font-size:11px;color:#9a8a70;white-space:nowrap}
+.wire a{color:var(--sage)}
+.newsimg{max-width:100%;max-height:280px;display:block;margin:.4rem 0;border:.5px solid #e8e0d0;object-fit:cover}
+.imgcap{font-size:9px;color:#9a8a70;margin:-.25rem 0 .5rem;font-style:italic}
+.rsum{background:var(--bg);padding:.6rem .85rem;font-size:14px;line-height:1.65;color:#3a3020;margin-bottom:.75rem;font-style:italic}
+.pulse-region{margin-bottom:.5rem}
+.pr-name{font-size:15px;font-weight:700;letter-spacing:.04em;margin-bottom:3px}
+.pr-li{font-size:14px;line-height:1.6;color:#3a3020;padding-left:.85em;text-indent:-.85em}
+.pr-li::before{content:"– "}
+.pr-li a{color:var(--sage)}
+.pr-quiet{font-size:14px;color:#aaa090;font-style:italic}
+.focus{border:1.5px solid var(--blk);padding:1.1rem;margin:.75rem 0}
+.f-tag{font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#b06020;font-weight:600;margin-bottom:5px}
+.f-hed{font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;line-height:1.35;margin-bottom:.6rem}
+.f-lede{font-size:15px;line-height:1.7;color:#3a3020}
+.f-lede a{color:var(--sage)}
+.f-lede p{margin-top:.55rem}
+.wl-item{font-size:15px;line-height:1.95;color:#3a3020;padding-left:1.4em;text-indent:-1.4em}
+.wl-item b{font-weight:600;color:#9a8a70}
+.srcnote{background:var(--bg);padding:.5rem .75rem;font-size:12px;color:#6a5a40;margin-top:.85rem;text-align:center;letter-spacing:.04em}
+.nav{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:.6rem 1.5rem;background:#fff;border-top:.5px solid #e8e0d0}
+.nav button{font-family:inherit;font-size:11px;color:var(--blk);background:none;border:.5px solid var(--blk);padding:5px 14px;cursor:pointer;letter-spacing:.05em}
+.nav button:disabled{opacity:.25;cursor:default}
+.nav button:not(:disabled):hover{background:var(--bg)}
+.pageno{font-size:9px;letter-spacing:.15em;color:#9a8a70}
+.toc{display:flex;gap:4px}
+.toc span{width:6px;height:6px;border-radius:50%;background:#d8d0c0;cursor:pointer}
+.toc span.on{background:var(--blk)}
+.layout{display:flex;gap:1.25rem;align-items:flex-start;justify-content:center;width:100%}
+.aside{width:230px;flex-shrink:0;position:sticky;top:1rem}
+.ap{background:#fffdf9;border:1px solid #e0dcd0;padding:.9rem 1rem;margin-bottom:.75rem}
+.ap-h{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b06020;border-bottom:1px solid #e8e0d0;padding-bottom:6px;margin-bottom:.65rem}
+.ap-t{font-size:13.5px;line-height:1.7;color:#3a3020}
+.ap-link{display:block;font-size:13.5px;color:#7a9464;text-decoration:none;padding:4px 0;border-bottom:.5px solid #f0ece0}
+.ap-link:last-child{border-bottom:none}
+.ap-link:hover{color:#5a7a3a}
+.bwrap{display:flex;flex-wrap:wrap;gap:5px}
+.bchip{font-size:13px;line-height:1.5;color:#3a3020;background:#f4f2ee;border:.5px solid #e8e0d0;padding:3px 8px;white-space:nowrap}
+.toc-link{display:flex;align-items:baseline;gap:8px;font-size:13.5px;color:#3a3020;text-decoration:none;padding:5px 0;border-bottom:.5px solid #f0ece0;cursor:pointer}
+.toc-link:last-child{border-bottom:none}
+.toc-link:hover{color:#7a9464}
+.toc-n{font-size:12px;color:#b06020;font-weight:600;min-width:19px}
+.navwrap{display:flex;flex-direction:column;gap:2px}
+@media(max-width:1240px){.aside{display:none}.layout{display:block}}
+@media(max-width:560px){.m-name{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="aside aside-l">
+  <div class="ap">
+    <p class="ap-h">今日品牌</p>
+    <div class="bwrap"><span class="bchip">やのまん</span><span class="bchip">Amazon</span><span class="bchip">Tate</span></div>
+  </div>
+</aside>
+<div class="paper" id="paper">
+
+<section class="page active">
+  <div class="mast">
+    <p class="m-eye">International Puzzle Intelligence · Est. 2026</p>
+    <div class="m-name">Puzzle<br><em>Market</em><br>Daily</div>
+    <p class="m-tag">The Global Record of Jigsaw Puzzle Commerce</p>
+  </div>
+  <div class="dateline"><span>Vol. I · No.156 · 2026年12月28日 週一</span><span>Front Page · News Wire</span></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">今日重點</span><div class="sec-l"></div></div>
+
+  <div class="story">
+    <p class="s-num">一</p>
+    <h2 class="s-hed">【美國法院】攝影師控 Amazon 敗訴：第三方賣家盜用商品照片，法院認定平台不必負責</h2>
+    <p class="s-body">攝影師 Barry Rosen 2024 年控告 Amazon，指第三方賣家未經同意把他的照片用在商品頁上。PetaPixel 引述 Law360 報導，加州聯邦法院 12 月下旬以簡易判決駁回他的直接與間接侵權主張：照片是由獨立賣家上傳，原告也未能證明 Amazon 鼓勵侵權，或從持續的侵權中取得直接經濟利益。判決援引美國最高法院 2026 年 3 月的 Cox v. Sony 案，也就是平台僅僅知情並不足以構成責任。</p>
+    <p class="s-src"><span class="warn">&#9888; 單一來源（兩篇報導同引 Law360；判決日一作 12/21、一作 12/23）</span> · <a href="https://petapixel.com/2026/12/27/photographer-loses-lawsuit-against-amazon-over-sellers-using-his-photos-without-permission/" target="_blank">PetaPixel →</a> · <a href="https://www.lawxyai.com/news/amazon-shielded-from-sellers-photo-infringement-by-central-district-of-california" target="_blank">Lawxy →</a> · <a href="https://petapixel.com/2026/11/13/photographer-can-take-jigsaw-puzzle-company-to-court-over-use-of-his-photos/" target="_blank">11 月拼圖公司 McGucken 案 →</a></p>
+  </div>
+
+  <div class="story">
+    <p class="s-num">二</p>
+    <h2 class="s-hed">【日本新品】やのまん推出角色外形拼圖 7 款，各 ¥4,180，另售 ¥4,950 專用框</h2>
+    <p class="s-body">やのまん 12/18 發布「ジグソーパズルシルエット」：拼完不是長方形，而是角色本身的外形。7 款分別是米奇（258 片）、米妮（304 片）、小美人魚（253 片）、小熊維尼兩款（各 266 片，其中一款為水彩風）、史迪奇（260 片）、奇奇蒂蒂（269 片）。專用框另售，共 6 種。公告未寫上市日。</p>
+    <img class="wire-img" src="https://prcdn.freetls.fastly.net/release_image/76359/135/76359-135-bdbd0aa910c6bbe6f6a9bfc5c9e293a3-1920x1280.jpg" alt="やのまん ジグソーパズルシルエット" style="max-width:100%;max-height:280px;object-fit:cover" onerror="this.style.display='none'">
+    <p class="imgcap">圖／株式会社やのまん新聞稿（PR TIMES）</p>
+    <p class="s-src"><span class="warn">&#9888; 單一來源（廠商新聞稿；dtimes 為同一稿件轉述）</span> · <a href="https://prtimes.com/main/html/rd/p/000000135.000076359.html" target="_blank">やのまん新聞稿 →</a> · <a href="https://dtimes.jp/post-1508870/" target="_blank">dtimes →</a></p>
+  </div>
+
+  <div class="story">
+    <p class="s-num">三</p>
+    <h2 class="s-hed">【藝術／日本】Tate 館藏透納 80 件以上在東京展出至 2/21，官方商品頁未列拼圖</h2>
+    <p class="s-body"><b>展覽摘要｜</b>「テート美術館 ターナー展――崇高の絵画、現代美術との対話」以自然的「崇高」為主軸，分主題、大致依時序展出倫敦 Tate 收藏的透納油畫與水彩 80 件以上，並與現代藝術作品並置對照。畫面以暴風雨海面、雪崩、月光與大氣光線為主。</p>
+    <p class="s-body"><b>藝術家｜</b>J.M.W. 透納（Turner）；現代部分包括 Olafur Eliasson、Cornelia Parker、Mark Rothko、Wolfgang Tillmans、Katie Paterson 等。<b>作品｜</b>《グリゾン州の雪崩》（1810）、《捕鯨船エレバス号に万歳！》（1846）、《荒海と難破船》（約 1840–45）。<b>展期與地點｜</b>2026/10/24–2027/2/21，東京上野國立西洋美術館（12/28–1/1 休館）；之後巡迴大阪中之島美術館。</p>
+    <p class="s-body">官方商品頁列有漫畫家坂本真一聯名商品、米果聯名包裝等，未見拼圖。透納的大面積天色與海面做成拼圖難度偏高，適合列入名畫題材的高片數選項評估（本報推論）。</p>
+    <img class="wire-img" src="https://metropolisjapan.com/wp-content/uploads/2026/11/150845_x-1000x559.webp" alt="透納展主視覺" style="max-width:100%;max-height:280px;object-fit:cover" onerror="this.style.display='none'">
+    <p class="imgcap">圖／Metropolis Japan 展覽頁</p>
+    <p class="s-src"><span class="ok">&#10003; 雙來源確認（展覽官網、Metropolis）</span> · <a href="https://turner2026-27.exhibit.jp/contents/" target="_blank">展覽官網 →</a> · <a href="https://turner2026-27.exhibit.jp/goods/" target="_blank">官方商品頁 →</a> · <a href="https://metropolisjapan.com/events/turner-exhibition-national-museum-of-western-art/" target="_blank">Metropolis →</a></p>
+  </div>
+
+  <div class="why"><p class="s-body"><b>Why it matters｜</b>本案不是拼圖案件。但本報 11/14 報導的 McGucken 案，被告是使用照片的拼圖公司本身，法院准許原告續行多數主張。兩案放在一起看：圖像權利人向使用圖片的廠商追究，和向刊登平台追究，是兩件不同的事。授權圖拼圖品牌若遇到賣家盜用商品圖，不宜預期平台會替品牌擔責（本報推論，非法律意見；單一地區法院的簡易判決，是否上訴未知）。</p></div>
+  <div class="why"><p class="s-body"><b>Why it matters｜</b>やのまん這組產品的框比拼圖本體貴（¥4,950 對 ¥4,180），片數只有 253–304 片，廠商以室內擺飾介紹。它賣的比較像牆面裝飾，難度不是重點（本報推論；銷售表現未查）。</p></div>
+
+  <div class="ednote">
+    <p class="ed-h">Editor's Note · 今日判斷</p>
+    <p class="ed-t">今日市場平穩，無結構性訊號。年末假期新品與通路消息很少，本期以一則美國著作權判決和兩則日本內容為主。</p>
+    <p class="ed-t" style="margin-top:.6rem"><b>更正｜</b>本報 12/27 頭條二介紹的大創「亀田の柿の種」150 片拼圖，亀田製菓官方已在 10/19 宣布登場，並非新上市；廠商宣傳重點是「難易度MAX」。該期網頁已於當日加註更正。</p>
+  </div>
+</section>
+
+<section class="page">
+  <div class="mast-mini"><span class="mm-name">Puzzle <em>Market</em> Daily</span><span class="mm-date">News Wire · No.156 · 2026-12-28</span></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">News Wire</span><div class="sec-l"></div></div>
+  <p class="wire-cat">全球藝術策展與藝術 IP 風向球</p>
+  <div class="wire"><span class="geo">[日本]</span> <b>高松市美術館年度展以「錯誤」為題，5 位作家談故障與失序</b>
+    <p style="margin-top:.35rem"><b>展覽摘要｜</b>「高松コンテンポラリーアート・アニュアル vol.13 Error―予定不調和」介紹在各種錯誤、故障與缺陷中創作的作家。館方認為意外的錯誤會讓人混亂，也可能帶來新的觀看角度。</p>
+    <p><b>藝術家｜</b>大川原暢人、佐藤瞭太郎、関口潮、德永葵、宮田彩加。<b>作品｜</b>作品清單未公布。<br><b>展期與地點｜</b>2027/1/30–3/14，香川縣高松市美術館。</p>
+    <p><b>商業轉化觀察｜</b>未見商品消息。故障、錯位這類視覺若做成拼圖會干擾辨圖，是否適合要看實際作品（本報推論）。</p>
+    <img class="wire-img" src="https://www.museum.or.jp/storage/article_objects/2026/11/26/9a914cc3423d.jpg" alt="高松市美術館 vol.13 展覽圖" style="max-width:100%;max-height:280px;object-fit:cover" onerror="this.style.display='none'">
+    <p class="imgcap">圖／インターネットミュージアム展覽頁</p>
+    <span class="src">&#9888; 單一來源（展覽資訊頁） · <a href="https://www.museum.or.jp/event/127901" target="_blank">インターネットミュージアム →</a></span></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">本週值得追蹤</span><div class="sec-l"></div></div>
+  <p class="wl-item"><b>1</b>　12/29（週二）價格定錨：Metro Hobbies A$39.99 是否維持、是否補貨</p>
+  <p class="wl-item"><b>2</b>　12/30（週三）中東貨架快照：阿聯地標題材拼圖是否仍在</p>
+  <p class="wl-item"><b>3</b>　McGucken 對拼圖公司的著作權案後續進度</p>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">Regional Pulse</span><div class="sec-l"></div></div>
+  <div class="rsum">假期週，各區新消息都少。</div>
+  <div class="pulse-region"><p class="pr-name">日本</p><p class="pr-li">やのまん新品與透納展見頭版；BEVERLY 只發年末年初休業公告。</p></div>
+  <div class="pulse-region"><p class="pr-name">北美</p><p class="pr-li">著作權判決見頭版；三個 YouTube 頻道 48 小時內無新片。</p></div>
+  <div class="pulse-region"><p class="pr-name">歐洲</p><p class="pr-li">AEPUZZ 最新仍為 12/8；Tate Shop 拼圖分類 17 件，與 12/24 件數相同。</p></div>
+  <div class="pulse-region"><p class="pr-name">澳洲</p><p class="pr-li">AJPA 最新仍為 12/22；賽事頁列出 7 場 2027 年州賽，內容同 12/23 本報。</p></div>
+  <div class="pulse-region"><p class="pr-name">中東／大中華</p><p class="pr-li">查無拼圖產業訊號。</p></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">Source Desk</span><div class="sec-l"></div></div>
+  <div class="srcnote">本期可用：PetaPixel、Lawxy、PR TIMES、dtimes、透納展官網、Metropolis Japan、インターネットミュージアム、BEVERLY、AJPA、AEPUZZ、Tate、YouTube、Google News。受阻：Reddit（HTTP 404／429）、The Toy Book 與 Toy World（HTTP 403）、PuzzleWarehouse 與 Jigsaw Junkies（HTTP 403）。</div>
+</section>
+
+<div class="nav">
+  <button id="prev">← 上一頁</button>
+  <div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+    <a href="https://admeliora-tw.github.io/puzzle-daily/" style="font-size:9px;letter-spacing:.12em;color:#6a5a40;text-decoration:none;border-bottom:.5px solid #d8d0c0;padding-bottom:2px;" title="回到歷期索引">&#8592; 全部期數</a><span class="pageno" id="pgno">PAGE 1 / 2</span>
+    <div class="toc" id="toc"></div>
+  </div>
+  <button id="next">下一頁 →</button>
+</div>
+</div>
+
+<script>
+(function(){
+  var pages=document.querySelectorAll('.page'),cur=0,n=pages.length;
+  var prev=document.getElementById('prev'),next=document.getElementById('next'),pgno=document.getElementById('pgno'),toc=document.getElementById('toc');
+  for(var i=0;i<n;i++){var d=document.createElement('span');d.dataset.i=i;d.onclick=function(){go(+this.dataset.i)};toc.appendChild(d)}
+  function go(i){if(i<0||i>=n)return;pages[cur].classList.remove('active');cur=i;pages[cur].classList.add('active');
+    pgno.textContent='PAGE '+(cur+1)+' / '+n;prev.disabled=(cur===0);next.disabled=(cur===n-1);
+    var dots=toc.children;for(var j=0;j<n;j++)dots[j].className=(j===cur)?'on':'';
+    window.scrollTo(0,0)}
+  prev.onclick=function(){go(cur-1)};next.onclick=function(){go(cur+1)};
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
+  var x0=null;
+  document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  document.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;
+    if(Math.abs(dx)>60){dx<0?go(cur+1):go(cur-1)}x0=null},{passive:true});
+  window.goPage=go;
+  var h=parseInt((location.hash||'').replace('#p',''),10);
+  go(isNaN(h)?0:h-1);
+})();
+</script>
+<aside class="aside aside-r">
+  <div class="ap">
+    <p class="ap-h">本期目錄</p>
+    <a class="toc-link" onclick="goPage(0);return false;"><span class="toc-n">P1</span>今日三大重點</a><a class="toc-link" onclick="goPage(1);return false;"><span class="toc-n">P2</span>News Wire 五維度</a>
+  </div>
+  <div class="ap">
+    <p class="ap-h">前後期</p>
+    <div class="navwrap"><a class="ap-link" href="2026-12-27.html">&larr; 2026-12-27</a></div>
+  </div>
+  <div class="ap">
+    <p class="ap-h">歷期</p>
+    <a class="ap-link" href="https://admeliora-tw.github.io/puzzle-daily/">全部期數索引 &rarr;</a>
+    <p class="ap-t" style="margin-top:.5rem;color:#9a8a70">鍵盤 &larr; &rarr; 或滑動可翻頁</p>
+  </div>
+</aside>
+</div>
+</body>
+</html>
