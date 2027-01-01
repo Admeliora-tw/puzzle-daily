@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puzzle Market Daily · 2027-01-01 · No.160</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--sage:#7a9464;--amber:#c47a30;--lav:#9080a8;--blk:#1e1a14;--bg:#f4f2ee}
+body{background:#e8e6e0;font-family:"Segoe UI","Noto Sans TC",sans-serif;color:var(--blk);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:1rem .5rem}
+.paper{background:#fff;max-width:720px;width:100%;position:relative;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+.page{display:none;padding:1.5rem 1.5rem 5.6rem;animation:fadein .25s ease;min-height:1060px}
+.page.active{display:block}
+@keyframes fadein{from{opacity:.4}to{opacity:1}}
+.mast{text-align:center;padding-bottom:.7rem;border-bottom:1.5px solid var(--blk)}
+.m-eye{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#6a5a40;margin-bottom:5px}
+.m-name{font-family:'Playfair Display',Georgia,serif;font-size:42px;font-weight:900;line-height:.9;letter-spacing:-1px}
+.m-name em{font-style:italic;font-weight:400}
+.m-tag{font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:#8a7a60;margin-top:6px}
+.dateline{display:flex;justify-content:space-between;font-size:12px;color:#6a5a40;padding:5px 0;border-bottom:1.5px solid var(--blk);margin-bottom:.6rem}
+.mast-mini{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px solid var(--blk);padding-bottom:.45rem;margin-bottom:.6rem}
+.mm-name{font-family:'Playfair Display',Georgia,serif;font-size:19px;font-weight:900}
+.mm-name em{font-style:italic;font-weight:400}
+.mm-date{font-size:11px;color:#6a5a40}
+.sec{margin:1rem 0 .5rem;display:flex;align-items:center;gap:8px}
+.sec-l{flex:1;height:1px;background:var(--blk)}
+.sec-t{font-size:8px;letter-spacing:.26em;text-transform:uppercase;white-space:nowrap}
+.story{padding:.7rem 0;border-bottom:.5px solid #e8e0d0}
+.story:last-child{border-bottom:none}
+.s-num{font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#9a8a70;margin-bottom:2px}
+.s-hed{font-size:18px;font-weight:700;line-height:1.32;margin-bottom:5px}
+.s-body{font-size:15px;line-height:1.65;color:#3a3020}
+.s-src{font-size:11px;color:#9a8a70;margin-top:5px}
+.s-src a{color:var(--sage);text-decoration:underline}
+.ok{color:#5a8040}.warn{color:#b07020}
+.viral{color:#b02020;font-weight:700}
+.why{font-size:14px;line-height:1.55;color:#3a3020;margin-top:5px;padding-left:.75rem;border-left:2px solid var(--sage)}
+.why b{color:#5a8040;font-weight:600}
+.ednote{background:var(--bg);padding:.8rem 1rem;margin-top:.75rem}
+.ed-h{font-family:'Playfair Display',Georgia,serif;font-size:15px;font-weight:700;margin-bottom:5px}
+.ed-t{font-size:14px;line-height:1.7;color:#3a3020}
+.wire-cat{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin:.75rem 0 .25rem;color:#6a5a40}
+.wire{padding:.4rem 0;border-bottom:.5px solid #ececec;font-size:15px;line-height:1.6;color:#3a3020}
+.wire:last-child{border-bottom:none}
+.wire b{font-weight:700;color:var(--blk)}
+.wire .geo{font-weight:600;color:#6a5a90;font-size:12px}
+.wire .src{font-size:11px;color:#9a8a70;white-space:nowrap}
+.wire a{color:var(--sage)}
+.newsimg{max-width:100%;max-height:280px;display:block;margin:.4rem 0;border:.5px solid #e8e0d0;object-fit:cover}
+.imgcap{font-size:9px;color:#9a8a70;margin:-.25rem 0 .5rem;font-style:italic}
+.rsum{background:var(--bg);padding:.6rem .85rem;font-size:14px;line-height:1.65;color:#3a3020;margin-bottom:.75rem;font-style:italic}
+.pulse-region{margin-bottom:.5rem}
+.pr-name{font-size:15px;font-weight:700;letter-spacing:.04em;margin-bottom:3px}
+.pr-li{font-size:14px;line-height:1.6;color:#3a3020;padding-left:.85em;text-indent:-.85em}
+.pr-li::before{content:"– "}
+.pr-li a{color:var(--sage)}
+.pr-quiet{font-size:14px;color:#aaa090;font-style:italic}
+.focus{border:1.5px solid var(--blk);padding:1.1rem;margin:.75rem 0}
+.f-tag{font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#b06020;font-weight:600;margin-bottom:5px}
+.f-hed{font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;line-height:1.35;margin-bottom:.6rem}
+.f-lede{font-size:15px;line-height:1.7;color:#3a3020}
+.f-lede a{color:var(--sage)}
+.f-lede p{margin-top:.55rem}
+.wl-item{font-size:15px;line-height:1.95;color:#3a3020;padding-left:1.4em;text-indent:-1.4em}
+.wl-item b{font-weight:600;color:#9a8a70}
+.srcnote{background:var(--bg);padding:.5rem .75rem;font-size:12px;color:#6a5a40;margin-top:.85rem;text-align:center;letter-spacing:.04em}
+.nav{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:.6rem 1.5rem;background:#fff;border-top:.5px solid #e8e0d0}
+.nav button{font-family:inherit;font-size:11px;color:var(--blk);background:none;border:.5px solid var(--blk);padding:5px 14px;cursor:pointer;letter-spacing:.05em}
+.nav button:disabled{opacity:.25;cursor:default}
+.nav button:not(:disabled):hover{background:var(--bg)}
+.pageno{font-size:9px;letter-spacing:.15em;color:#9a8a70}
+.toc{display:flex;gap:4px}
+.toc span{width:6px;height:6px;border-radius:50%;background:#d8d0c0;cursor:pointer}
+.toc span.on{background:var(--blk)}
+.layout{display:flex;gap:1.25rem;align-items:flex-start;justify-content:center;width:100%}
+.aside{width:230px;flex-shrink:0;position:sticky;top:1rem}
+.ap{background:#fffdf9;border:1px solid #e0dcd0;padding:.9rem 1rem;margin-bottom:.75rem}
+.ap-h{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b06020;border-bottom:1px solid #e8e0d0;padding-bottom:6px;margin-bottom:.65rem}
+.ap-t{font-size:13.5px;line-height:1.7;color:#3a3020}
+.ap-link{display:block;font-size:13.5px;color:#7a9464;text-decoration:none;padding:4px 0;border-bottom:.5px solid #f0ece0}
+.ap-link:last-child{border-bottom:none}
+.ap-link:hover{color:#5a7a3a}
+.bwrap{display:flex;flex-wrap:wrap;gap:5px}
+.bchip{font-size:13px;line-height:1.5;color:#3a3020;background:#f4f2ee;border:.5px solid #e8e0d0;padding:3px 8px;white-space:nowrap}
+.toc-link{display:flex;align-items:baseline;gap:8px;font-size:13.5px;color:#3a3020;text-decoration:none;padding:5px 0;border-bottom:.5px solid #f0ece0;cursor:pointer}
+.toc-link:last-child{border-bottom:none}
+.toc-link:hover{color:#7a9464}
+.toc-n{font-size:12px;color:#b06020;font-weight:600;min-width:19px}
+.navwrap{display:flex;flex-direction:column;gap:2px}
+@media(max-width:1240px){.aside{display:none}.layout{display:block}}
+@media(max-width:560px){.m-name{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="aside aside-l">
+  <div class="ap">
+    <p class="ap-h">今日品牌</p>
+    <div class="bwrap"><span class="bchip">羅浮宮</span></div>
+  </div>
+</aside>
+<div class="paper" id="paper">
+
+<section class="page active">
+  <div class="mast">
+    <p class="m-eye">International Puzzle Intelligence · Est. 2026</p>
+    <div class="m-name">Puzzle<br><em>Market</em><br>Daily</div>
+    <p class="m-tag">The Global Record of Jigsaw Puzzle Commerce</p>
+  </div>
+  <div class="dateline"><span>Vol. I · No.160 · 2027年1月1日 週五</span><span>Front Page · News Wire</span></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">今日重點</span><div class="sec-l"></div></div>
+
+  <div class="story">
+    <p class="s-num">一</p>
+    <h2 class="s-hed">【公有領域日】1931 年作品今天進入美國公版：達利《記憶的堅持》、康丁斯基《音樂室》在列；歐洲多數國家另開放 1956 年去世者，包括 Pollock</h2>
+    <p class="s-body">Duke 大學公有領域研究中心今年列出的美術作品有：達利《記憶的堅持》、卡蘿《Frieda and Diego Rivera》、里維拉《The Rivals》、恩斯特《Loplop Introduces Members of the Surrealist Group》、康丁斯基《音樂室》、Landowski《基督像》；書籍有法文原版《Histoire de Babar》。該清單只談美國法；頁面另提到美國第九巡迴上訴法院對部分外國作品有不同的年限算法。</p>
+    <p class="s-body">「作者死後 70 年」的英國與歐洲多數國家，今天到期的是 1956 年去世者，Copyright Lately 點名 Pollock 的許多作品、劇作家布萊希特與《小熊維尼》作者 A. A. Milne；插畫家 E. H. Shepard 的維尼插圖在英國仍受保護到 2047 年。</p>
+    <img class="wire-img" src="https://cspd.law.duke.edu/wp-content/uploads/sites/11/2026/12/Public-Domain-Day-2027-Montage-CC-BY-4-FINAL-1024x576.png" alt="2027 年公有領域日作品拼貼" style="max-width:100%;max-height:280px;object-fit:cover" onerror="this.style.display='none'">
+    <p class="imgcap">圖／Duke Center for the Study of the Public Domain，2027 公有領域日拼貼（CC BY 4.0）</p>
+    <p class="s-src"><span class="ok">&#10003; 雙來源確認（Duke、Smithsonian、Copyright Lately）</span> · <a href="https://cspd.law.duke.edu/publicdomainday/2027" target="_blank">Duke →</a> · <a href="https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/" target="_blank">Smithsonian →</a> · <a href="https://copyrightlately.com/public-domain-2027/" target="_blank">Copyright Lately →</a></p>
+  </div>
+
+  <div class="story">
+    <p class="s-num">二</p>
+    <h2 class="s-hed">【AI 與拼圖】MakeUseOf 實測：拍照交給三款 AI 解《向日葵》拼圖的一塊區域，兩款分別用 11 分鐘、21 分鐘解出</h2>
+    <p class="s-body">MakeUseOf 編輯 Amir Bohlooli 12/31 記錄：把一款 1,000 片梵谷《向日葵》玻璃拼圖某區域的散片、盤面與參考圖拍照交給 AI。ChatGPT 6.3 Astra 11 分鐘給出逐片指引（含旋轉方向）；Claude Opus 5.6 用 21 分鐘，同樣正確；Gemini 4 Carbon 等了超過 90 分鐘，且把 86 格算成 96 格。作者指出，模型是自己寫解題程式再執行，不是看一眼就知道答案。</p>
+    <p class="s-src"><span class="warn">&#9888; 單一來源（MakeUseOf，單一作者實測）</span> · <a href="https://www.makeuseof.com/solving-jigsaw-puzzles-with-chatgpt-63-astra-claude-opus-56-and-gemini-4-carbon/" target="_blank">MakeUseOf →</a></p>
+  </div>
+
+  <div class="story">
+    <p class="s-num">三</p>
+    <h2 class="s-hed">【博物館商店】羅浮宮線上商店「遊戲與拼圖」51 件，館藏名作 150 片微型拼圖統一 13.90 歐元</h2>
+    <p class="s-body">本報今天查看分類第 1 頁，看到 9 款 150 片微型拼圖，題材含《蒙娜麗莎》、《大宮女》、《自由領導人民》、薩莫色雷斯勝利女神等，售價都是 13.90 歐元。《大宮女》商品頁標示材質為紙板與紙、尺寸 6×3×15.5 公分。同頁另有一款 99 片達文西拼圖由 14.95 降為 9.90 歐元。這是單日貨架快照，本報未查得這批商品的上市日期。</p>
+    <img class="wire-img" src="https://boutique.louvre.fr/files/products/81962/934673-1f3ede94-xl/products-934673.jpg" alt="羅浮宮《大宮女》150 片微型拼圖" style="max-width:100%;max-height:280px;object-fit:cover" onerror="this.style.display='none'">
+    <p class="imgcap">圖／羅浮宮線上商店：《大宮女》150 片微型拼圖商品照</p>
+    <p class="s-src"><span class="warn">&#9888; 單一來源（本報貨架觀察）</span> · <a href="https://www.boutique.louvre.fr/fr/products/400040-jeux-et-puzzles/" target="_blank">羅浮宮商店分類頁 →</a> · <a href="https://boutique.louvre.fr/fr/product/81962-micropuzzle-150-pieces-la-grande-odalisque.html" target="_blank">《大宮女》商品頁 →</a></p>
+  </div>
+
+  <div class="why"><p class="s-body"><b>Why it matters｜</b>同一張圖可能在美國可自由使用、在歐盟仍受保護：達利 1989 年去世，在「死後 70 年」地區尚未到期。館藏提供的圖檔、商標與聯名另需確認；台灣及其他市場年限不同，出貨前依銷售地逐一查（本段後半為本報推論）。</p></div>
+  <div class="why"><p class="s-body"><b>Why it matters｜</b>拍照就能得到逐片擺放指引，代表輔助解題的門檻降低。辦拼圖賽的單位可留意手機使用規定；這只是一位作者的單次測試，且只解一塊區域（本報推論）。</p></div>
+
+  <div class="ednote">
+    <p class="ed-h">Editor's Note · 今日判斷</p>
+    <p class="ed-t">新年第一天值得記下的是授權邊界：美國今天放行 1931 年的作品，歐洲放行 1956 年逝者，兩張清單並不相同。做名畫拼圖前，先按銷售地查，不能只看一張公版名單。</p>
+  </div>
+</section>
+
+<section class="page">
+  <div class="mast-mini"><span class="mm-name">Puzzle <em>Market</em> Daily</span><span class="mm-date">News Wire · No.160 · 2027-01-01</span></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">News Wire</span><div class="sec-l"></div></div>
+  <p class="wire-cat">全球藝術策展與藝術 IP 風向球</p>
+  <div class="wire"><span class="geo">[日本]</span> <b>東京都庭園美術館 1/16 起辦「愛を紡ぎ、祈りを刻む―リトアニアの手仕事―」</b><br>
+    <b>展覽摘要｜</b>館方稱是日本國內首次正式介紹立陶宛手工藝，由立陶宛國立博物館、國立美術館與 M.K. 丘爾廖尼斯美術館協助。展出生活器物與信仰物件，裝飾承襲古代波羅的世界觀，常見太陽、樹木與動物。會場是裝飾藝術風格的舊朝香宮邸。<br>
+    <b>藝術家｜</b>以無名工匠的器物為主，官方尚未公布個別作者名單。<b>作品｜</b>紡紗裝飾板（verpstė）、圍裙與亞麻織物、木工家具、陶器、籐籃、十字架、聖像與版畫；「沉思的基督」像。<b>展期與地點｜</b>2027/1/16–3/28，東京白金台・東京都庭園美術館。<br>
+    <b>商業轉化｜</b>織紋與生命樹類圖樣色塊分明，可作民藝主題拼圖的參考（本報推論；本次未查得拼圖商品）。
+    <span class="src">&#10003; 雙來源（美術手帖、インターネットミュージアム；內容同出館方發布） · <a href="https://bijutsutecho.com/magazine/news/exhibition/32851" target="_blank">美術手帖 →</a> · <a href="https://www.museum.or.jp/event/125169" target="_blank">インターネットミュージアム →</a></span></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">本週值得追蹤</span><div class="sec-l"></div></div>
+  <p class="wl-item"><b>1</b>　拼圖廠商是否推出 1931 年名畫的新品，以及銷售地區如何限定</p>
+  <p class="wl-item"><b>2</b>　Clementoni《吻》1000 片在澳洲 JB Hi-Fi 的商品頁連兩次讀不到，1/5 再查</p>
+  <p class="wl-item"><b>3</b>　Tate Modern 莫內展 2/25 開幕前，館方商店是否上架莫內拼圖</p>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">Regional Pulse</span><div class="sec-l"></div></div>
+  <div class="rsum">元旦拼圖產業消息清淡；授權年限與博物館商店是今天的重點。本週價格定錨未見超過 10% 的變動。</div>
+  <div class="pulse-region"><p class="pr-name">日本</p><p class="pr-li">BEVERLY 自 12/25 後無新公告；立陶宛手工藝展見上。</p></div>
+  <div class="pulse-region"><p class="pr-name">歐洲</p><p class="pr-li">AEPUZZ 最新仍為 12/8；羅浮宮貨架見頭版。</p></div>
+  <div class="pulse-region"><p class="pr-name">北美</p><p class="pr-li">公版清單見頭版；三個拼圖 YouTube 頻道 48 小時內無新片。</p></div>
+  <div class="pulse-region"><p class="pr-name">澳洲</p><p class="pr-li">AJPA 最新仍為 12/22 的 2027 州賽行事曆。</p></div>
+  <div class="pulse-region"><p class="pr-name">中東／大中華</p><p class="pr-li">中東每週三觀察，今日未排程；中文拼圖新聞本次查無結果。</p></div>
+
+  <div class="sec"><div class="sec-l"></div><span class="sec-t">Source Desk</span><div class="sec-l"></div></div>
+  <div class="srcnote">本期可用：Duke、Smithsonian、Copyright Lately、MakeUseOf、羅浮宮商店、美術手帖、インターネットミュージアム、BEVERLY、AJPA、AEPUZZ、YouTube、Google News。受阻：Reddit（HTTP 404／429）、The Toy Book 與 Toy World（HTTP 403）。</div>
+</section>
+
+<div class="nav">
+  <button id="prev">← 上一頁</button>
+  <div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+    <a href="https://admeliora-tw.github.io/puzzle-daily/" style="font-size:9px;letter-spacing:.12em;color:#6a5a40;text-decoration:none;border-bottom:.5px solid #d8d0c0;padding-bottom:2px;" title="回到歷期索引">&#8592; 全部期數</a><span class="pageno" id="pgno">PAGE 1 / 2</span>
+    <div class="toc" id="toc"></div>
+  </div>
+  <button id="next">下一頁 →</button>
+</div>
+</div>
+
+<script>
+(function(){
+  var pages=document.querySelectorAll('.page'),cur=0,n=pages.length;
+  var prev=document.getElementById('prev'),next=document.getElementById('next'),pgno=document.getElementById('pgno'),toc=document.getElementById('toc');
+  for(var i=0;i<n;i++){var d=document.createElement('span');d.dataset.i=i;d.onclick=function(){go(+this.dataset.i)};toc.appendChild(d)}
+  function go(i){if(i<0||i>=n)return;pages[cur].classList.remove('active');cur=i;pages[cur].classList.add('active');
+    pgno.textContent='PAGE '+(cur+1)+' / '+n;prev.disabled=(cur===0);next.disabled=(cur===n-1);
+    var dots=toc.children;for(var j=0;j<n;j++)dots[j].className=(j===cur)?'on':'';
+    window.scrollTo(0,0)}
+  prev.onclick=function(){go(cur-1)};next.onclick=function(){go(cur+1)};
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
+  var x0=null;
+  document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  document.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;
+    if(Math.abs(dx)>60){dx<0?go(cur+1):go(cur-1)}x0=null},{passive:true});
+  window.goPage=go;
+  var h=parseInt((location.hash||'').replace('#p',''),10);
+  go(isNaN(h)?0:h-1);
+})();
+</script>
+<aside class="aside aside-r">
+  <div class="ap">
+    <p class="ap-h">本期目錄</p>
+    <a class="toc-link" onclick="goPage(0);return false;"><span class="toc-n">P1</span>今日三大重點</a><a class="toc-link" onclick="goPage(1);return false;"><span class="toc-n">P2</span>News Wire 五維度</a>
+  </div>
+  <div class="ap">
+    <p class="ap-h">前後期</p>
+    <div class="navwrap"><a class="ap-link" href="2026-12-31.html">&larr; 2026-12-31</a></div>
+  </div>
+  <div class="ap">
+    <p class="ap-h">歷期</p>
+    <a class="ap-link" href="https://admeliora-tw.github.io/puzzle-daily/">全部期數索引 &rarr;</a>
+    <p class="ap-t" style="margin-top:.5rem;color:#9a8a70">鍵盤 &larr; &rarr; 或滑動可翻頁</p>
+  </div>
+</aside>
+</div>
+</body>
+</html>
